@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Catálogo de Ítems</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Catálogo de Ítems</h1>
+  <p style="text-align:center;"><a href="index.html">Ir al CRUD</a></p>
+
+  <!-- Buscador -->
+  <div style="text-align:center; margin: 20px 0;">
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Buscar por nombre o categoría..." 
+      style="padding:10px; width:60%; border-radius:8px; border:1px solid #ccc;">
+  </div>
+
+  <!-- Contenedor de cards -->
+  <div id="catalogContainer" class="catalog-container">
+    <!-- Aquí se insertarán las cards dinámicamente -->
+  </div>
+
+  <!-- Modal de detalle -->
+  <div id="itemModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <div id="modalBody">
+        <!-- Aquí se cargará la info del ítem seleccionado -->
+      </div>
+    </div>
+  </div>
+
+  <script src="catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico 60%",
+    "precio": 329000,
+    "categoria": "Periféricos",
+    "stock": 25,
+    "fecha": "2025-08-28",
+    "descripcion": "Switches lineales, keycaps PBT, cable USB-C desmontable.",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_988636-MLA80821439058_122024-O.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Audífonos Inalámbricos Pro",
+    "precio": 589000,
+    "categoria": "Audio",
+    "stock": 15,
+    "fecha": "2025-09-03",
+    "descripcion": "Cancelación activa de ruido y estuche de carga rápida.",
+    "imagen": "https://exitocol.vtexassets.com/arquivos/ids/29806209/Galaxy-Buds-3-Pro-Gris-SAMSUNG-ACCESORIOS-TELEFONIA-SM-R630NZAALTA-3577396_a.jpg?v=638918363088800000"
+  },
+  {
+    "id": 4,
+    "nombre": "Cámara Mirrorless X",
+    "precio": 5415151,
+    "categoria": "Fotografía",
+    "stock": 12,
+    "fecha": "2025-09-10",
+    "descripcion": "ninguna",
+    "imagen": "https://sony.scene7.com/is/image/sonyglobalsolutions/529_category?$goldenAreaImage$&fmt=png-alpha"
+  }
+]
